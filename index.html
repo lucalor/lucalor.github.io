@@ -83,6 +83,9 @@ dl>div.has-mark .row-mark{grid-column:2;grid-row:1 / span 2}
 .button:hover{background:#0d3d37}
 .mail{color:var(--sub);font-size:.95rem}
 footer{padding-block:1.15rem;color:var(--sub);font-size:.875rem}
+footer p{margin:0}
+.privacy-note{margin-top:.7rem;max-width:38rem;font-size:.8125rem;line-height:1.5}
+.privacy-note p+p{margin-top:.15rem}
 
 @media(max-width:780px){.bar{min-height:0;padding-block:.85rem;justify-content:space-between}.nav{justify-content:flex-end;column-gap:.7rem;row-gap:.2rem}}
 @media(max-width:650px){
@@ -231,7 +234,14 @@ footer{padding-block:1.15rem;color:var(--sub);font-size:.875rem}
   </section>
 </main>
 
-<footer class="wrap" data-it="Luca Lorenzini · Sito personale" data-en="Luca Lorenzini · Personal website">Luca Lorenzini · Sito personale</footer>
+<footer class="wrap">
+  <p class="site-note" data-it="Luca Lorenzini · Sito personale" data-en="Luca Lorenzini · Personal website">Luca Lorenzini · Sito personale</p>
+  <div class="privacy-note">
+    <p data-it="Sito personale statico, senza cookie e senza strumenti di tracciamento o di analisi." data-en="Personal static website with no cookies and no tracking or analytics tools.">Sito personale statico, senza cookie e senza strumenti di tracciamento o di analisi.</p>
+    <p data-it="Ospitato su GitHub Pages, che tratta gli indirizzi IP nei log tecnici di sicurezza." data-en="Hosted on GitHub Pages, which processes IP addresses in technical security logs.">Ospitato su GitHub Pages, che tratta gli indirizzi IP nei log tecnici di sicurezza.</p>
+    <p data-it="Le email inviate all’indirizzo email indicato sul sito sono usate solo per rispondere." data-en="Any emails sent to the email address shown on the site are used solely to reply.">Le email inviate all’indirizzo email indicato sul sito sono usate solo per rispondere.</p>
+  </div>
+</footer>
 
 <script>
 (function () {
